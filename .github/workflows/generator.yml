@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '22' }
       - name: tests — the generator, and the page tells the truth about the repo
-        run: node --test scripts/geo.test.mjs scripts/page-parity.test.mjs
+        run: node --test scripts/geo.test.mjs scripts/page-parity.test.mjs scripts/claims.test.mjs
       - name: the page holds the gated generator byte for byte
         run: node scripts/inline.mjs --check
       - name: the vertical examples are what the generator writes
